@@ -1,0 +1,39 @@
+{
+  "name": "restful-booker-cypress-tests",
+  "version": "1.0.0",
+  "description": "Cypress test automation suite for Restful Booker API",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "cypress:run:chrome": "cypress run --browser chrome",
+    "cypress:run:firefox": "cypress run --browser firefox",
+    "cypress:run:edge": "cypress run --browser edge",
+    "cypress:run:headless": "cypress run --headless",
+    "test": "cypress run",
+    "test:api": "cypress run --spec 'cypress/e2e/api/**'",
+    "test:auth": "cypress run --spec 'cypress/e2e/api/auth.cy.js'",
+    "test:booking": "cypress run --spec 'cypress/e2e/api/booking.cy.js'",
+    "test:ping": "cypress run --spec 'cypress/e2e/api/ping.cy.js'",
+    "lint": "eslint cypress --ext .js,.ts",
+    "lint:fix": "eslint cypress --ext .js,.ts --fix"
+  },
+  "keywords": [
+    "cypress",
+    "api-testing",
+    "automation",
+    "restful-booker",
+    "e2e-testing"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^13.6.2",
+    "eslint": "^8.56.0",
+    "eslint-plugin-cypress": "^2.15.1",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "moment": "^2.29.4"
+  }
+}

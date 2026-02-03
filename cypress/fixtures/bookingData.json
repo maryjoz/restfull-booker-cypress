@@ -1,0 +1,83 @@
+{
+  "validBooking": {
+    "firstname": "John",
+    "lastname": "Doe",
+    "totalprice": 111,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2024-01-01",
+      "checkout": "2024-01-02"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  "updateBooking": {
+    "firstname": "Jane",
+    "lastname": "Smith",
+    "totalprice": 200,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2024-02-01",
+      "checkout": "2024-02-05"
+    },
+    "additionalneeds": "Lunch"
+  },
+  "partialUpdateBooking": {
+    "firstname": "Updated Name",
+    "totalprice": 150
+  },
+  "invalidBooking": {
+    "firstname": "",
+    "lastname": "",
+    "totalprice": "invalid",
+    "depositpaid": "not_boolean",
+    "bookingdates": {
+      "checkin": "invalid-date",
+      "checkout": "invalid-date"
+    }
+  },
+  "authCredentials": {
+    "valid": {
+      "username": "admin",
+      "password": "password123"
+    },
+    "invalid": {
+      "username": "wronguser",
+      "password": "wrongpass"
+    }
+  },
+  "testUsers": [
+    {
+      "firstname": "Alice",
+      "lastname": "Johnson",
+      "totalprice": 150,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2024-03-01",
+        "checkout": "2024-03-03"
+      },
+      "additionalneeds": "WiFi"
+    },
+    {
+      "firstname": "Bob",
+      "lastname": "Wilson",
+      "totalprice": 250,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2024-04-01",
+        "checkout": "2024-04-07"
+      },
+      "additionalneeds": "Parking"
+    },
+    {
+      "firstname": "Charlie",
+      "lastname": "Brown",
+      "totalprice": 300,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2024-05-01",
+        "checkout": "2024-05-10"
+      },
+      "additionalneeds": "Late checkout"
+    }
+  ]
+}
