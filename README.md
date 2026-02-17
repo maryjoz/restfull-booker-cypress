@@ -2,6 +2,8 @@
 
 This project contains automated API tests for the [Restful Booker API](https://restful-booker.herokuapp.com/apidoc/index.html) using Cypress.
 
+**Note:** This project is provided as a demonstration and is not intended as a comprehensive or exhaustive suite of tests.
+
 ## Project Structure
 
 ```
